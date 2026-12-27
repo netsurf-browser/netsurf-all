@@ -46,9 +46,6 @@
 [submodule "libnsutils"]
 	path = libnsutils
 	url = git://git.netsurf-browser.org/libnsutils.git/
-[submodule "libutf8proc"]
-	path = libutf8proc
-	url = git://git.netsurf-browser.org/libutf8proc.git/
 [submodule "libnspsl"]
 	path = libnspsl
 	url = git://git.netsurf-browser.org/libnspsl.git
