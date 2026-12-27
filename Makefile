@@ -162,3 +162,11 @@ dist:
 	$(eval DIST_FILE := $(COMPONENT)-${GIT_VER})
 	$(Q)git-archive-all --force-submodules --prefix=$(DIST_FILE)/ $(DIST_FILE).tgz
 	$(Q)mv $(DIST_FILE).tgz $(DIST_FILE).tar.gz
+
+# Build a template changelog
+cl-template:
+	$(Q)( \
+		git submodule status; \
+		git ls-tree $$(git tag -l --sort v:refname | tail -n1) \
+	) | awk \
+		'/^ .*/{mods[$$2] = $$1; vers[$$2]=$$3} /^[^ ].*/{if ($$4 in mods && mods[$$4] != $$3) {print "# "$$4" "vers[$$4]; system("cd "$$4" && git log --pretty=\"format:  - %s\" "$$3".."mods[$$4]); print "\n"}}' > $@
