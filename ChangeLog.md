@@ -52,19 +52,19 @@ NetSurf 3.11
 * Debug: Added descendant bounding boxes to HTML box tree dumps.
 * Built in: Cleaned up generated `about:` pages.
 
-* LibParserUtils library ?.?.? (parser building utility functions):
+* LibParserUtils library 0.2.5 (parser building utility functions):
   - Optimised consuming from buffer.
   - Optimised endian detection.
   - Added new API to append vector to buffer.
 
-* Hubbub library ?.?.? (HTML parser):
+* Hubbub library 0.3.8 (HTML parser):
   - Massively optimised element type detection using perfect hash.
   - Optimised and updated performance tester.
   - Fixed bitrot in tests.
   - Improved example client code.
   - Buildsystem improvements.
 
-* LibCSS library ?.?.? (CSS parser and selection engine):
+* LibCSS library 0.9.2 (CSS parser and selection engine):
   - Added support for SVG `fill-opacity` property.
   - Added support for SVG `stroke-opacity` property.
   - Added support for CSS property wide `revert` value.
@@ -85,7 +85,7 @@ NetSurf 3.11
   - Improved example code.
   - Added new tests.
 
-* LibDOM library ?.?.? (Document Object Model):
+* LibDOM library 0.4.2 (Document Object Model):
   - Fixed XML parser error handling.
   - Fixed XML parser empty document handling.
   - Added DOMTokenList implementation.
@@ -104,7 +104,7 @@ NetSurf 3.11
   - Faster decoding.
   - Updated documentation.
 
-* LibSVGTiny library ?.?.? (SVG support):
+* LibSVGTiny library 0.1.8 (SVG support):
   - Fixed X11 example utility build.
   - Implemented path arc correctly.
   - Updated documentation.
@@ -128,7 +128,7 @@ NetSurf 3.11
 * Fixed auto-scroll crash when pointer leaves core window.
 * Allow drag and drop loading of WEBP image format.
 
-* RUfl library ?.?.? (RISC OS Unicode support):
+* RUfl library 0.1.0 (RISC OS Unicode support):
   - Added astral character support.
   - RUfl_cache version now in filename.
   - Support for multiple versions of RUfl_cache coexisting.
