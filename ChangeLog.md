@@ -1,6 +1,24 @@
 Change Log
 ==========
 
+NetSurf 3.13
+------------
+
+### Core / All platforms
+
+* Docs/Buildsystem: continue migration to GitHub
+* Test: use correct pkg-config settings
+
+### RISC OS-Specific
+
+* Fix crash when processing Internationalized Domain Names
+  (the utf8proc library in the `arm-unknown-riscos` SDK was misconfigured)
+
+### Haiku-Specific
+
+* Fix crash on shutdown
+* Minor build fixes from haikuports
+
 NetSurf 3.12
 ------------
 
