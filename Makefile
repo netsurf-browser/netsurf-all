@@ -19,7 +19,7 @@
 
 # Component settings
 COMPONENT := netsurf-all
-COMPONENT_VERSION := 3.12
+COMPONENT_VERSION := 3.13
 
 # Targets
 
